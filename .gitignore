@@ -1,0 +1,16 @@
+# Terraform state (contiene secretos: claves de Storage Account, etc.)
+terraform.tfstate
+terraform.tfstate.*
+*.tfstate
+*.tfstate.backup
+
+# Directorio de providers descargados
+.terraform/
+
+# Variables con secretos locales
+*.auto.tfvars
+terraform.tfvars
+
+# Credenciales y claves
+*.pem
+*.key
